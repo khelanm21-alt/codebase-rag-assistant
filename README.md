@@ -11,3 +11,9 @@ Ask questions about any GitHub repo using AI.
 - Python
 - FAISS
 - OpenAI
+
+## 🚀 How to Run
+
+```bash
+pip install -r requirements.txt
+python rag_chat.py
